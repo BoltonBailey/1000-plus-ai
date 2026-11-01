@@ -2,7 +2,7 @@
 
 > ⚠️ This website/repo was developed from a fork of [the 1000+ theorems project](https://1000-plus.github.io/) using AI to identify additional formalizations. Not all entries may be correct characterizations of the state of formalization of these statements.
 
-The entries of this list are extracted from Wikipedia's [List of theorems](https://en.wikipedia.org/wiki/List_of_theorems) and its sister lists of mathematical statements: [List of lemmas](https://en.wikipedia.org/wiki/List_of_lemmas), [List of conjectures](https://en.wikipedia.org/wiki/List_of_conjectures), [List of inequalities](https://en.wikipedia.org/wiki/List_of_inequalities), [List of mathematical identities](https://en.wikipedia.org/wiki/List_of_mathematical_identities), [List of fundamental theorems](https://en.wikipedia.org/wiki/List_of_fundamental_theorems), and [List of misnamed theorems](https://en.wikipedia.org/wiki/List_of_misnamed_theorems).
+The entries of this list are extracted from Wikipedia's [List of theorems](https://en.wikipedia.org/wiki/List_of_theorems) and its sister lists of mathematical statements: [List of lemmas](https://en.wikipedia.org/wiki/List_of_lemmas), [List of conjectures](https://en.wikipedia.org/wiki/List_of_conjectures), [List of inequalities](https://en.wikipedia.org/wiki/List_of_inequalities), [List of mathematical identities](https://en.wikipedia.org/wiki/List_of_mathematical_identities), [List of fundamental theorems](https://en.wikipedia.org/wiki/List_of_fundamental_theorems), [List of misnamed theorems](https://en.wikipedia.org/wiki/List_of_misnamed_theorems), and [List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), as well as the pages in [Category:Conjectures](https://en.wikipedia.org/wiki/Category:Conjectures) and its subcategories.
 
 
 ## Linking to the list
@@ -31,7 +31,7 @@ For an example of a file with a formalization entry, see [Q208416.md](_thm/Q2084
 * `id_suffix` (optional): disambiguates an entry when two theorems have the same wikidata identifier. `X` means an extra theorem on a Wikipedia page (e.g. a generalization or special case), `A`/`B`/... means different theorems on one Wikipedia page that doesn't have a "main" theorem.
 * `msc_classification`: Our best guess of the [MSC-classification](https://msc2020.org/) of this theorem. Please PR a better suggestion!
 * `wikipedia_links`: list of exact wikipedia links to the relevant page(s). Each link has the format `[[Page name]]` or `[[Wikilink|Displayed name]]`.
-* `source_list` (optional): which of the Wikipedia source lists the entry was extracted from (e.g. `List of lemmas`). Entries without this field come from the original [List of theorems](https://en.wikipedia.org/wiki/List_of_theorems).
+* `source_list` (optional): which of the Wikipedia source lists the entry was extracted from (e.g. `List of lemmas`, or `Category:Conjectures` for pages taken from that category tree). Entries without this field come from the original [List of theorems](https://en.wikipedia.org/wiki/List_of_theorems).
 * Then zero or more entries for the formalizations in any of the supported proof assistants (`isabelle`, `hol_light`, `rocq` (formerly `coq`), `lean`, `metamath`, `mizar`). Several formalization entries for one assistant are allowed.
 
 For each formalization in each proof assistant, we record the following information
